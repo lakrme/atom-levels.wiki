@@ -1,4 +1,4 @@
-# Dokumentation
+# Benutzerdokumentation
 
 > **Stand:** Version `0.1.0`
 
@@ -17,8 +17,6 @@
   6. [Level-Code ausführen](#)
   7. [Globale Einstellungen](#)
   8. [Liste aller Shortcuts](#)
-3. [Informationen für Sprachentwickler](#)
-  1. [Die Konfigurationsdatei für Level-Sprachen](#)
   
 ***
 
