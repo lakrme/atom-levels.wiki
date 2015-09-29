@@ -47,13 +47,13 @@ Zur Erstellung und Ausführung von Level-Code-Programmen stellt das **Levels**-P
 
 ## Dokumentation
 
-[**Dokumentation für Benutzer**](Benutzerdokumentation)
+[**Dokumentation für Benutzer**](Dokumentation-für-Benutzer)
 
 Dokumentation für Benutzer des Pakets. Beschreibt die Installation des Pakets in Atom, sowie dessen Verwendung (Installation und Deinstallation von Level-Programmiersprachen, Sprach- und Levelauswahl, Ausführung von Level-Code, Konfiguration installierter Sprachen, globale Paketeinstellungen, etc.).
 
 ***
 
-[**Dokumentation für Sprachentwickler**](#)
+[**Dokumentation für Sprachentwickler**](Dokumentation-für-Sprachentwickler)
 
 Dokumentation für Entwickler von LPS-Level-Programmiersprachen, die mit **Levels** verwendet werden sollen. Beschreibt, wie eine mit dem LPS-Plug-in erstellte Level-Programmiersprache konfiguriert werden muss, um mit dem **Levels**-Paket kompatibel zu sein.
 
