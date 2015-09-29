@@ -6,8 +6,8 @@
 
 ### Inhaltsverzeichnis:
 1. [Installation](#installation)
-  1. [Installation über den Texteditor](#)
-  2. [Installation über die Kommandozeile](#)
+  1. [Installation über den Texteditor](#installation-%C3%BCber-den-texteditor-empfohlen)
+  2. [Installation über die Kommandozeile](#installation-%C3%BCber-die-kommandozeile)
 2. [Verwendung](#verwendung)
   1. [Level-Sprachen installieren](#)
   2. [Level-Sprachen deinstallieren](#)
