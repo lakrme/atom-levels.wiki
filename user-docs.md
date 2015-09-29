@@ -6,13 +6,17 @@
 
 ### Inhaltsverzeichnis:
 1. [Installation](#installation)
-  1. [Installation über den Texteditor](#installation-%C3%BCber-den-texteditor-empfohlen)
+  1. [Installation über den Texteditor (empfohlen)](#installation-%C3%BCber-den-texteditor-empfohlen)
   2. [Installation über die Kommandozeile](#installation-%C3%BCber-die-kommandozeile)
 2. [Verwendung](#verwendung)
   1. [Level-Sprachen installieren](#)
   2. [Level-Sprachen deinstallieren](#)
-  3. [Level-Sprache](#sprachauswahl)
-  4. [Levelaus
+  3. [Level-Sprachen kofigurieren](#)
+  4. [Level-Sprache auswählen](#sprachauswahl)
+  5. [Level auswählen](#)
+  6. [Level-Code ausführen](#)
+  7. [Globale Einstellungen](#)
+  8. [Liste aller Shortcuts](#)
 3. [Informationen für Sprachentwickler](#)
   1. [Die Konfigurationsdatei für Level-Sprachen](#)
   
@@ -46,7 +50,7 @@ verwendet werden, wobei `<package_version>` durch die jeweilige Versionsnummer z
 
 ***
 
-Wenn alles geklappt hat, wird **Levels** nun in den Community Packages unter *Atom > Preferences... > Packages* aufgeführt. Ggf. kann das Paket hier auch aktiviert bzw. deaktiviert werden. Zudem sind hier auch die [globalen Paketeinstellungen](#TODO) zu finden.
+Wenn alles geklappt hat, wird **Levels** nun in den Community Packages unter *Atom > Preferences... > Packages* aufgeführt. Ggf. kann das Paket hier auch aktiviert bzw. deaktiviert werden. Des Weiteren sind hier auch die [globalen Paketeinstellungen](#TODO) zu finden.
 
 ## Verwendung
 
