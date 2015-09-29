@@ -8,14 +8,14 @@
   1. [Installation über den Texteditor (empfohlen)](#installation-%C3%BCber-den-texteditor-empfohlen)
   2. [Installation über die Kommandozeile](#installation-%C3%BCber-die-kommandozeile)
 2. [Verwendung](#verwendung)
-  1. [Level-Sprachen installieren](#)
-  2. [Level-Sprachen deinstallieren](#)
-  3. [Level-Sprachen kofigurieren](#)
-  4. [Level-Sprache auswählen](#sprachauswahl)
-  5. [Level auswählen](#)
-  6. [Level-Code ausführen](#)
-  7. [Globale Einstellungen](#)
-  8. [Liste aller Shortcuts](#)
+  1. [Level-Sprache installieren](#level-sprache-installieren)
+  2. [Level-Sprache deinstallieren](#level-sprache-deinstallieren)
+  3. [Level-Sprache konfigurieren](#level-sprache-konfigurieren)
+  4. [Level-Sprache auswählen](#level-sprache-auswählen)
+  5. [Level auswählen](#level-auswählen)
+  6. [Level-Code-Programm ausführen](#level-code-programm-ausführen)
+  7. [Globale Einstellungen](#globale-einstellungen)
+  8. [Liste aller Shortcuts](#liste-aller-shortcuts)
   
 ***
 
@@ -51,6 +51,18 @@ Wenn alles geklappt hat, wird **Levels** nun in den Community Packages unter *At
 
 ## Verwendung
 
-### Sprachen install
+### Level-Sprache installieren
 
-### 
+### Level-Sprache deinstallieren
+
+### Level-Sprache konfigurieren
+
+### Level-Sprache auswählen
+
+### Level auswählen
+
+### Level-Code-Programm ausführen
+
+### Globale Einstellungen
+
+### Liste aller Shortcuts
