@@ -1,4 +1,4 @@
-> **Garantierte Kompabilität dieser Seite:** `<=0.1.0`
+> **Garantierte Kompatibilität dieser Seite:** `<=0.1.0`
 
 ***
 
