@@ -5,27 +5,11 @@
 ***
 
 ### Inhaltsverzeichnis:
-1. [Installation](#Installation)
-2. Verwendung
-  1. Sprachen installieren
-  2. Sprachen deinstallieren
+1. [Installation](#installation)
+2. [Verwendung](#verwendung)
+  1. [Sprachen installieren](#)
+  2. [Sprachen deinstallieren](#)
   
 ***
-
-asasmdklajsdaasjkdjasldjaslödkasödas
-d
-asd
-as
-da
-sd
-asd
-as
-d
-asd
-as
-da
-sd
-asd
-as
 
 ## Installation
