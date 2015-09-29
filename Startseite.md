@@ -18,15 +18,15 @@
 
 ## Grundlagen
 
-# Was ist eine gestufte Programmiersprache?
+### Was ist eine gestufte Programmiersprache?
 
 *(noch nicht vorhanden)*
 
-# Was ist ein Level-Code-Programm?
+### Was ist ein Level-Code-Programm?
 
 *(noch nicht vorhanden)*
 
-# Was ist das LPS-Plug-in für Eclipse?
+### Was ist das LPS-Plug-in für Eclipse?
 
 *(noch nicht vorhanden)*
 
