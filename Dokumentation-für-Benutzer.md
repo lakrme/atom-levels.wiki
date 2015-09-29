@@ -1,5 +1,3 @@
-# Dokumentation für Benutzer
-
 > **Stand:** Version `0.1.0`
 
 ***
