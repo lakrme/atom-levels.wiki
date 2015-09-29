@@ -1,4 +1,4 @@
-> **Stand:** Version `0.1.0`
+> **Garantierte Kompabilität dieser Seite:** `<=0.1.0`
 
 ***
 
