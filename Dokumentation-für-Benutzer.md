@@ -2,7 +2,8 @@
 
 ***
 
-### Inhaltsverzeichnis:
+**Inhaltsverzeichnis:**
+
 1. [Installation](#installation)
   1. [Installation über den Texteditor (empfohlen)](#installation-%C3%BCber-den-texteditor-empfohlen)
   2. [Installation über die Kommandozeile](#installation-%C3%BCber-die-kommandozeile)
