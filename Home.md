@@ -1,13 +1,12 @@
-**Levels** ist ein Paket für den quelloffenen Texteditor [**Atom**](https://atom.io/), welches die Erstellung und Ausführung von *Level-Code-Programmen* ermöglicht. Level-Code-Programme sind Programme sogenannter *gestufter Programmiersprachen* (im Folgenden auch oft als *Level-Programmiersprachen* bezeichnet) - speziell gestufter Programmiersprachen, die mit dem [**LPS-Plug-in für Eclipse**](#TODO) erstellt wurden.
+> **Garantierte Kompatibilität dieser Seite:** `<=0.1.0`
+
+**Levels** ist ein Paket für den quelloffenen Texteditor [**Atom**](https://atom.io/), welches ein Interface für mit dem [**LPS-Plug-in für Eclipse**](#TODO) erstellte *gestufte Programmiersprachen* zur Verfügung stellt. Das **Levels**-Paket ermöglicht die Erstellung und Ausführung von Programmen solcher Programmiersprachen (sogenannten *Level-Code-Programmen*) in Atom.
 
 ***
 
 **Inhaltsverzeichnis:**
 
 1. [Grundlagen](#grundlagen)
-  1. [Was ist eine gestufte Programmiersprache?](#)
-  2. [Was ist ein Level-Code-Programm?](#)
-  3. [Was ist das LPS-Plug-in für Eclipse?](#)
 2. [Funktionen](#funktionen)
 3. [Dokumentation](#dokumentation)
 4. [Ausblick](#ausblick)
@@ -16,15 +15,19 @@
 
 ## Grundlagen
 
-### Was ist eine gestufte Programmiersprache?
+**Gestufte Programmiersprachen**
 
 *(noch nicht vorhanden)*
 
-### Was ist ein Level-Code-Programm?
+***
+
+**Level-Code-Programme**
 
 *(noch nicht vorhanden)*
 
-### Was ist das LPS-Plug-in für Eclipse?
+***
+
+**LPS-Plug-in für Eclipse**
 
 *(noch nicht vorhanden)*
 
