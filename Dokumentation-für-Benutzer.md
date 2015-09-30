@@ -99,6 +99,45 @@ Falls eine Level-Sprache ausgewählt wurde, erfolgt die Levelauswahl analog zur 
 
 ### Level-Code-Programm ausführen
 
+Wurde eine Level-Sprache ausgewählt, kann der aktuelle Level-Code im Texteditor-Tab über den `Run`-Button im Terminal (rot markiert) oder das Shortcut `ctrl-alt-r` ausgeführt werden (vorher abspeichern! - die Executable benötigt nämlich einen Dateipfad):
+
+![](https://dl.dropboxusercontent.com/u/21612159/levels/run.png)
+
+Wie zu sehen ist, werden Warnungen und Ausführungsfehler sowohl im Terminal als auch im Texteditor-Fenster farbig hervorgehoben. Durch einen Klick auf die erste Zeile einer Warnung oder eines Fehlers im Terminal wird der Cursor im Texteditor an die entsprechende Position gesetzt. Befindet sich der Cursor in einer Zeile, die eine Warnung oder einen Fehler enthält, wird zudem eine entsprechende Annotation im Texteditor angezeigt.
+
 ### Globale Einstellungen
 
+Die globalen Paketeinstellungen sind unter *Atom > Preferences... > Packages > levels* zu finden. Hier lassen sich momentan folgende Konfigurationen vornehmen:
+
+* `Default Terminal Font Size` (Default: `12`): Die initiale Schriftgröße (in `px`) im Terminal. Die Schriftgröße für einzelne Terminals lässt sich über die Kontrollleiste des Terminal-Panels anpassen. Die `Default Terminal Font Size` bestimmt die Standard-Schriftgröße für neue Terminals.
+
+* `Initially Hide The Terminal` (Default: `false`): Terminals lassen sich ein- und aufklappen. Diese Einstellung bestimmt, ob neue Terminals initial standardmäßig ein- oder aufgeklappt sein sollen.
+
+* `Default Terminal Size` (Default: `20`): Die initiale Größe (in Zeilen) von Terminals. Über die Kontrollleiste lassen sich Terminals in der Vertikalen verkleinern bzw. vergrößern. Die `Default Terminal Size` bestimmt die Standardgröße neuer Terminals.
+
+* `Show All Error Notifications` (Default: `true`): Legt fest ob *alle* Paketbenachrichtigungen vom Typ `Error` angezeigt werden, oder nur *wichtige*.
+
+* `Show All Info Notifications` (Default: `true`): Legt fest ob *alle* Paketbenachrichtigungen vom Typ `Info` angezeigt werden, oder nur *wichtige*.
+
+* `Show All Success Notifications` (Default: `true`): Legt fest ob *alle* Paketbenachrichtigungen vom Typ `Success` angezeigt werden, oder nur *wichtige*.
+
+* `Show All Warning Notifications` (Default: `true`): Legt fest ob *alle* Paketbenachrichtigungen vom Typ `Warning` angezeigt werden, oder nur *wichtige*.
+
+* `When To Write The Language Information File Header` (Default: `before saving the buffer`): Um Level-Code-Programme sitzungsübergreifend mit einer Level-Sprache und insbesondere auch mit einem bestimmten Level dieser Sprache verknüpfen zu können, verwendet **Levels** *File Header*. Ein File Header ist ein Kommentar in der ersten Zeile der Datei und hat die Form `Language: <languageName>, Level: <levelName>`. Mit dieser Einstellung wird festgelegt, *wann* File Header in der erste Zeile der Datei geschrieben werden. Hier gibt es zwei Möglichkeiten:
+  * `before saving the buffer`: Beim Speichern eines Level-Code-Programms wird der File Header noch *vor* dem Abspeichern hinzugefügt bzw. aktualisiert.
+  * `after setting the level`: Der File Header wird jedes Mal geschrieben/aktualisiert, wenn das Level eingestellt wird.
+
 ### Liste aller Shortcuts
+
+| Shortcut       | Beschreibung                                        |
+|----------------|-----------------------------------------------------|
+| `ctrl-alt-m`   | Öffnet (Schließt) den Language Manager              | 
+| `ctrl-alt-l`   | Öffnet (Schließt) den Level Selector                |
+| `ctrl-alt-t`   | Klappt das Terminal ein (auf)                       |
+| `ctrl-alt-+`   | Inkrementiert die Schriftgröße im Terminal          |
+| `ctrl-alt--`   | Dekrementiert die Schriftgröße im Terminal          |
+| `ctrl-alt-f`   | Wechselt den Fokus zwischen Texteditor und Terminal |
+| `ctrl-alt-up`  | Scrollt zum Anfang des Terminalinhalts              |
+| `ctrl-alt-down`| Scrollt zum Ende des Terminalinhalts                |
+| `ctrl-alt-r`   | Führt das Level-Code-Programm aus                   |
+| `ctrl-alt-s`   | Stoppt die Ausführung *(noch nicht unterstützt)*    |
